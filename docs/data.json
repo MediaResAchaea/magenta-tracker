@@ -17,10 +17,10 @@
   }
  ],
  "guild": "872599744793419776",
- "generated_at": "2026-11-28T21:00:07.067070+00:00",
+ "generated_at": "2026-11-28T22:00:06.175167+00:00",
  "refresh_hours": 6,
- "since_id": "1576340298001555561",
- "count": 1367,
+ "since_id": "1576355111758725171",
+ "count": 1368,
  "channels": {
   "north-of-new-thera": "874108288957034556",
   "scarlattan-theatre": "872606826657624116",
@@ -20766,6 +20766,21 @@
    "reply_to": null,
    "reply_excerpt": "",
    "url": "https://discord.com/channels/872599744793419776/1397231331565633659/1576340298001555561"
+  },
+  {
+   "id": "1576355111758725171",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "1397231331565633659",
+   "channel": "feedback / Quest Syntax / Hints/ Obscurity",
+   "ts": "2026-11-28T21:52:25.905000+00:00",
+   "edited": null,
+   "content": "Yeah basically anything can be adjusted here",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/1397231331565633659/1576355111758725171"
   }
  ]
 }
