@@ -17,10 +17,10 @@
   }
  ],
  "guild": "872599744793419776",
- "generated_at": "2026-11-28T20:00:05.446189+00:00",
+ "generated_at": "2026-11-28T21:00:07.067070+00:00",
  "refresh_hours": 6,
- "since_id": "1576275834078109892",
- "count": 1364,
+ "since_id": "1576340298001555561",
+ "count": 1367,
  "channels": {
   "north-of-new-thera": "874108288957034556",
   "scarlattan-theatre": "872606826657624116",
@@ -20721,6 +20721,51 @@
    "reply_to": null,
    "reply_excerpt": "",
    "url": "https://discord.com/channels/872599744793419776/874108288957034556/1576275834078109892"
+  },
+  {
+   "id": "1576337147772928123",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "1397231331565633659",
+   "channel": "feedback / Quest Syntax / Hints/ Obscurity",
+   "ts": "2026-11-28T20:41:02.957000+00:00",
+   "edited": null,
+   "content": "So, Dragon Quest.  SPOILERS BELOW!!!\n\n||\nAs things stand rn it looks like the progression goes like:\n\nLevels 1-5 Newbie Intro\nLevels 5-10 Beku confrontation into Rimba discovery about the Great Rock\nLevel 25+ Great Rock conspiracy\n\n= Newbiehood Ends Here =\n\nLevel 50 Dakhota Hills Investigation\nLevel 75 Find the courier\n\nLevel 90 Travel to Ceylon and relive the history of the kidnap\n\nLevel 99 Do the Foray (such as it is)\n\nI think that the courier + foray stages are the weakest parts by far.\n\nMy vague thoughts on a plan for improvement are to start bottom up:\n\nChapter 1 is fine.\n\nChapter 2: add additional ambience, flavour, reactions, and lore into the newbie areas that respond to Beku, cultist, kidnap, etc, to actually make the story feel more authentic and immersive and relevant instead of just bolted on.\n\nChapter 3: I think this one is probably the strongest part of the original segment. But we can make a bigger deal out of this and add some followup conversation with your partners in the inns so that it remains relevant throughout your adventure. e.g After Great Rock you can chat a bit and the denizens share some of their information. \n\nChapter 3.5 (**new**) : Prior to level 50, introduce a low level quest to popular new-player areas (Actar, Manara, Forestwatch, Adryn Keep would be a good one) that involve one of *their* children being kidnapped and recently released/rescued just like you. This could be a factional town (to introduce factional towns beyond what TASKs do) too maybe. Could involve a new cultists hideout that you need to clear out as a new mid level bashing area, something that introduces new content and keeps the story fresh.\n\nNote: We could also bump this part up to level 40 ish and push the Dakhota section later too.\n\nChapter 4: I think this section is mostly good but we can do more to streamline the hints and make it more interactive and immersive. I think the notebook is kinda neat though!\n\nChapter 5: The Courier is just infuriating and bad filler. I'd like to rework this so you have to actually watch his route, maybe lay a trap or potentially utilise some city-specific feature in order to progress. e.g Ashtan could maybe get an occultist to rubble it, Targ could piety or use something to interrogate him, so on. **This is the part I most want ideas for!**\n\nChapter 6: The Ceylon section is mostly fine I think too. More streamlining and refactoring to prevent the various bugs and issues. That said, travelling to Ceylon should also probably be way cooler than it is. **Open to thoughts and suggestions here also**.\n\nChapter 7: The foray just needs rebuilt entirely I think. It should have more puzzles and dungeon-esque mechanics to solve. Require use of dragoncraft abilities as I originally envisaged. And end in a suitably cool boss fight that delivers on the lore and build up. \n||\n\nI'm open to thoughts and suggestions and input on this if anyone has something to say!",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/1397231331565633659/1576337147772928123"
+  },
+  {
+   "id": "1576337182623273142",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-11-28T20:41:11.266000+00:00",
+   "edited": null,
+   "content": "https://discord.com/channels/872599744793419776/1397231331565633659/1576337147772928123",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1576337182623273142"
+  },
+  {
+   "id": "1576340298001555561",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "1397231331565633659",
+   "channel": "feedback / Quest Syntax / Hints/ Obscurity",
+   "ts": "2026-11-28T20:53:34.030000+00:00",
+   "edited": null,
+   "content": "Adding alerts is on the list. And Rogues would have their own thing to do ofc.",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/1397231331565633659/1576340298001555561"
   }
  ]
 }
