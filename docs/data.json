@@ -17,10 +17,10 @@
   }
  ],
  "guild": "872599744793419776",
- "generated_at": "2026-11-28T16:00:04.126911+00:00",
+ "generated_at": "2026-11-28T17:00:04.637658+00:00",
  "refresh_hours": 6,
- "since_id": "1576246008374100190",
- "count": 1360,
+ "since_id": "1576275834078109892",
+ "count": 1364,
  "channels": {
   "north-of-new-thera": "874108288957034556",
   "scarlattan-theatre": "872606826657624116",
@@ -20661,6 +20661,66 @@
    "reply_to": null,
    "reply_excerpt": "",
    "url": "https://discord.com/channels/872599744793419776/874108288957034556/1576246008374100190"
+  },
+  {
+   "id": "1576275529680818199",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-11-28T16:36:12.059000+00:00",
+   "edited": null,
+   "content": "Rhivona tells you, \"Pain.\"",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1576275529680818199"
+  },
+  {
+   "id": "1576275543140081740",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-11-28T16:36:15.268000+00:00",
+   "edited": null,
+   "content": "note: this was not about heraldry",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1576275543140081740"
+  },
+  {
+   "id": "1576275716503376107",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-11-28T16:36:56.601000+00:00",
+   "edited": null,
+   "content": "You say, \"Shipmates.\"",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1576275716503376107"
+  },
+  {
+   "id": "1576275834078109892",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-11-28T16:37:24.633000+00:00",
+   "edited": null,
+   "content": "shipmates are on thin ice!!",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1576275834078109892"
   }
  ]
 }
