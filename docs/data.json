@@ -17,10 +17,10 @@
   }
  ],
  "guild": "872599744793419776",
- "generated_at": "2026-11-29T16:00:04.445980+00:00",
+ "generated_at": "2026-11-29T17:00:05.465081+00:00",
  "refresh_hours": 6,
- "since_id": "1576613817012592793",
- "count": 1376,
+ "since_id": "1576640757647802531",
+ "count": 1377,
  "channels": {
   "north-of-new-thera": "874108288957034556",
   "scarlattan-theatre": "872606826657624116",
@@ -20901,6 +20901,21 @@
    "reply_to": null,
    "reply_excerpt": "",
    "url": "https://discord.com/channels/872599744793419776/874108288957034556/1576613817012592793"
+  },
+  {
+   "id": "1576640757647802531",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-11-29T16:47:29.192000+00:00",
+   "edited": null,
+   "content": "TIL I can actually add stuff to the renown shop without needing a coder",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1576640757647802531"
   }
  ]
 }
