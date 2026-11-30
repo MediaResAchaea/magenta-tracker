@@ -17,10 +17,10 @@
   }
  ],
  "guild": "872599744793419776",
- "generated_at": "2026-11-30T15:00:04.856820+00:00",
+ "generated_at": "2026-11-30T16:00:05.087992+00:00",
  "refresh_hours": 6,
- "since_id": "1576690760340734146",
- "count": 1383,
+ "since_id": "1576984949590859888",
+ "count": 1385,
  "channels": {
   "north-of-new-thera": "874108288957034556",
   "scarlattan-theatre": "872606826657624116",
@@ -21006,6 +21006,36 @@
    "reply_to": null,
    "reply_excerpt": "",
    "url": "https://discord.com/channels/872599744793419776/874108288957034556/1576690760340734146"
+  },
+  {
+   "id": "1576984886638673981",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "1518031317315489855",
+   "channel": "feedback / Mnemosyne Dungeon Feedback",
+   "ts": "2026-11-30T15:34:55.937000+00:00",
+   "edited": null,
+   "content": "Mostly because Edra is only human! (Sadly)",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/1518031317315489855/1576984886638673981"
+  },
+  {
+   "id": "1576984949590859888",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "1518031317315489855",
+   "channel": "feedback / Mnemosyne Dungeon Feedback",
+   "ts": "2026-11-30T15:35:10.946000+00:00",
+   "edited": null,
+   "content": "However, he's gonna split off some of the planned changes today to make stilling and pausing etc less painful for you guys",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/1518031317315489855/1576984949590859888"
   }
  ]
 }
