@@ -17,10 +17,10 @@
   }
  ],
  "guild": "872599744793419776",
- "generated_at": "2026-12-01T05:00:04.711013+00:00",
+ "generated_at": "2026-12-01T06:00:05.697193+00:00",
  "refresh_hours": 6,
- "since_id": "1577136936735215749",
- "count": 1522,
+ "since_id": "1577194653382479985",
+ "count": 1526,
  "channels": {
   "north-of-new-thera": "874108288957034556",
   "scarlattan-theatre": "872606826657624116",
@@ -23103,6 +23103,66 @@
    "reply_to": null,
    "reply_excerpt": "",
    "url": "https://discord.com/channels/872599744793419776/874108288957034556/1577136936735215749"
+  },
+  {
+   "id": "1577187910942326797",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-12-01T05:01:40.703000+00:00",
+   "edited": null,
+   "content": "<@1538981793095614595> is the goat!!!",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1577187910942326797"
+  },
+  {
+   "id": "1577187928675979326",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-12-01T05:01:44.931000+00:00",
+   "edited": null,
+   "content": "I am tripling his salary",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1577187928675979326"
+  },
+  {
+   "id": "1577194639163793459",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-12-01T05:28:24.836000+00:00",
+   "edited": null,
+   "content": "should only be the look lines",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1577194639163793459"
+  },
+  {
+   "id": "1577194653382479985",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-12-01T05:28:28.226000+00:00",
+   "edited": null,
+   "content": "the base ones",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1577194653382479985"
   }
  ]
 }
