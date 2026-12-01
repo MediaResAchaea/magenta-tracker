@@ -17,10 +17,10 @@
   }
  ],
  "guild": "872599744793419776",
- "generated_at": "2026-11-30T23:00:08.652367+00:00",
+ "generated_at": "2026-12-01T00:00:09.119912+00:00",
  "refresh_hours": 6,
- "since_id": "1577095138969387169",
- "count": 1513,
+ "since_id": "1577102902227378336",
+ "count": 1514,
  "channels": {
   "north-of-new-thera": "874108288957034556",
   "scarlattan-theatre": "872606826657624116",
@@ -22962,6 +22962,27 @@
    "reply_to": null,
    "reply_excerpt": "",
    "url": "https://discord.com/channels/872599744793419776/874108288957034556/1577095138969387169"
+  },
+  {
+   "id": "1577102902227378336",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-11-30T23:23:53.046000+00:00",
+   "edited": null,
+   "content": "https://klipy.com/gifs/im-waiting-daffy-duck",
+   "attachments": [],
+   "embeds": [
+    {
+     "title": "Daffy Duck Impatiently Waiting",
+     "desc": null,
+     "url": "https://klipy.com/gifs/im-waiting-daffy-duck"
+    }
+   ],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1577102902227378336"
   }
  ]
 }
