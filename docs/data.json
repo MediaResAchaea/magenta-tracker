@@ -17,10 +17,10 @@
   }
  ],
  "guild": "872599744793419776",
- "generated_at": "2026-12-01T12:00:07.297694+00:00",
+ "generated_at": "2026-12-01T13:00:05.723303+00:00",
  "refresh_hours": 6,
- "since_id": "1577194653382479985",
- "count": 1526,
+ "since_id": "1577301097842999348",
+ "count": 1527,
  "channels": {
   "north-of-new-thera": "874108288957034556",
   "scarlattan-theatre": "872606826657624116",
@@ -23163,6 +23163,21 @@
    "reply_to": null,
    "reply_excerpt": "",
    "url": "https://discord.com/channels/872599744793419776/874108288957034556/1577194653382479985"
+  },
+  {
+   "id": "1577301097842999348",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-12-01T12:31:26.563000+00:00",
+   "edited": null,
+   "content": "FYI I don't recall who was having issues but Fallenelders pieces should redeem properly now",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1577301097842999348"
   }
  ]
 }
