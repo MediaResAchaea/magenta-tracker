@@ -17,10 +17,10 @@
   }
  ],
  "guild": "872599744793419776",
- "generated_at": "2026-12-02T22:00:05.708157+00:00",
+ "generated_at": "2026-12-02T23:00:06.056132+00:00",
  "refresh_hours": 6,
- "since_id": "1577551376152662066",
- "count": 1641,
+ "since_id": "1577812182698037329",
+ "count": 1642,
  "channels": {
   "north-of-new-thera": "874108288957034556",
   "scarlattan-theatre": "872606826657624116",
@@ -24906,6 +24906,21 @@
    "reply_to": null,
    "reply_excerpt": "",
    "url": "https://discord.com/channels/872599744793419776/1518031317315489855/1577551376152662066"
+  },
+  {
+   "id": "1577812182698037329",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "872602471690797076",
+   "channel": "matsuhama-arena",
+   "ts": "2026-12-02T22:22:18.688000+00:00",
+   "edited": null,
+   "content": "I am not here today but it will be fixed soon tm",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/872602471690797076/1577812182698037329"
   }
  ]
 }
