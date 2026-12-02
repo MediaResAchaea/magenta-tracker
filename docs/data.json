@@ -17,10 +17,10 @@
   }
  ],
  "guild": "872599744793419776",
- "generated_at": "2026-12-02T03:00:06.646421+00:00",
+ "generated_at": "2026-12-02T04:00:07.188637+00:00",
  "refresh_hours": 6,
- "since_id": "1577494483661099053",
- "count": 1620,
+ "since_id": "1577528887594848347",
+ "count": 1621,
  "channels": {
   "north-of-new-thera": "874108288957034556",
   "scarlattan-theatre": "872606826657624116",
@@ -24591,6 +24591,21 @@
    "reply_to": null,
    "reply_excerpt": "",
    "url": "https://discord.com/channels/872599744793419776/874108288957034556/1577494483661099053"
+  },
+  {
+   "id": "1577528887594848347",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-12-02T03:36:35.872000+00:00",
+   "edited": null,
+   "content": "I will see if we can get cards sellable on the auctionhouse too",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1577528887594848347"
   }
  ]
 }
