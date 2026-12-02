@@ -17,10 +17,10 @@
   }
  ],
  "guild": "872599744793419776",
- "generated_at": "2026-12-01T23:00:06.224915+00:00",
+ "generated_at": "2026-12-02T00:00:05.955810+00:00",
  "refresh_hours": 6,
- "since_id": "1577392723499941970",
- "count": 1563,
+ "since_id": "1577469355418189956",
+ "count": 1564,
  "channels": {
   "north-of-new-thera": "874108288957034556",
   "scarlattan-theatre": "872606826657624116",
@@ -23724,6 +23724,21 @@
    "reply_to": null,
    "reply_excerpt": "",
    "url": "https://discord.com/channels/872599744793419776/874108288957034556/1577392723499941970"
+  },
+  {
+   "id": "1577469355418189956",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-12-01T23:40:02.295000+00:00",
+   "edited": null,
+   "content": "There is not at the moment but I have had a few requests for a 50 pack of festives, when Mak wakes up I will ask him",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1577469355418189956"
   }
  ]
 }
