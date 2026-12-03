@@ -17,10 +17,10 @@
   }
  ],
  "guild": "872599744793419776",
- "generated_at": "2026-12-03T15:00:04.805741+00:00",
+ "generated_at": "2026-12-03T16:00:04.690864+00:00",
  "refresh_hours": 6,
- "since_id": "1577937964833439795",
- "count": 1649,
+ "since_id": "1578073241543647315",
+ "count": 1656,
  "channels": {
   "north-of-new-thera": "874108288957034556",
   "scarlattan-theatre": "872606826657624116",
@@ -25026,6 +25026,117 @@
    "reply_to": null,
    "reply_excerpt": "",
    "url": "https://discord.com/channels/872599744793419776/874108288957034556/1577937964833439795"
+  },
+  {
+   "id": "1578066751520903189",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "1340100103414878350",
+   "channel": "feedback / Crafting items expansion ideas",
+   "ts": "2026-12-03T15:13:52.625000+00:00",
+   "edited": null,
+   "content": "Don't make me regret opening this thread back up",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/1340100103414878350/1578066751520903189"
+  },
+  {
+   "id": "1578066766960136305",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "1340100103414878350",
+   "channel": "feedback / Crafting items expansion ideas",
+   "ts": "2026-12-03T15:13:56.306000+00:00",
+   "edited": null,
+   "content": "<:Despair:1281513020702330890>",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/1340100103414878350/1578066766960136305"
+  },
+  {
+   "id": "1578072829918978240",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-12-03T15:38:01.828000+00:00",
+   "edited": null,
+   "content": "Hmm",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1578072829918978240"
+  },
+  {
+   "id": "1578072847694307399",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-12-03T15:38:06.066000+00:00",
+   "edited": null,
+   "content": "There is a fell voice in the air",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1578072847694307399"
+  },
+  {
+   "id": "1578072970226835537",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-12-03T15:38:35.280000+00:00",
+   "edited": null,
+   "content": "https://klipy.com/gifs/saruman-weather",
+   "attachments": [],
+   "embeds": [
+    {
+     "title": "Saruman Casting Weather Spell",
+     "desc": null,
+     "url": "https://klipy.com/gifs/saruman-weather"
+    }
+   ],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1578072970226835537"
+  },
+  {
+   "id": "1578073063793360939",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-12-03T15:38:57.588000+00:00",
+   "edited": null,
+   "content": "Cuiva nwalca Carnirasse....",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1578073063793360939"
+  },
+  {
+   "id": "1578073241543647315",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-12-03T15:39:39.967000+00:00",
+   "edited": null,
+   "content": "I've located the source of the malevolence...\n\nhttps://discord.com/channels/872599744793419776/872600815578255370/1578073175156203665",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1578073241543647315"
   }
  ]
 }
