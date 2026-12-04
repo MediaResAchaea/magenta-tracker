@@ -17,10 +17,10 @@
   }
  ],
  "guild": "872599744793419776",
- "generated_at": "2026-12-04T17:00:06.047855+00:00",
+ "generated_at": "2026-12-04T18:00:04.899872+00:00",
  "refresh_hours": 6,
- "since_id": "1578455579704172717",
- "count": 1765,
+ "since_id": "1578457227214328061",
+ "count": 1766,
  "channels": {
   "north-of-new-thera": "874108288957034556",
   "scarlattan-theatre": "872606826657624116",
@@ -26784,6 +26784,21 @@
    "reply_to": null,
    "reply_excerpt": "",
    "url": "https://discord.com/channels/872599744793419776/872606826657624116/1578455579704172717"
+  },
+  {
+   "id": "1578457227214328061",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "872606826657624116",
+   "channel": "scarlattan-theatre",
+   "ts": "2026-12-04T17:05:29.285000+00:00",
+   "edited": null,
+   "content": "wouldn't be its own post anyway yeah",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/872606826657624116/1578457227214328061"
   }
  ]
 }
