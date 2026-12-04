@@ -17,10 +17,10 @@
   }
  ],
  "guild": "872599744793419776",
- "generated_at": "2026-12-04T14:00:05.612356+00:00",
+ "generated_at": "2026-12-04T15:00:05.231450+00:00",
  "refresh_hours": 6,
- "since_id": "1578264930673492040",
- "count": 1750,
+ "since_id": "1578425279909724251",
+ "count": 1754,
  "channels": {
   "north-of-new-thera": "874108288957034556",
   "scarlattan-theatre": "872606826657624116",
@@ -26553,6 +26553,66 @@
    "reply_to": null,
    "reply_excerpt": "",
    "url": "https://discord.com/channels/872599744793419776/874108288957034556/1578264930673492040"
+  },
+  {
+   "id": "1578421888055779503",
+   "author_id": "1233523505006383184",
+   "author": "Edra",
+   "channel_id": "872606826657624116",
+   "channel": "scarlattan-theatre",
+   "ts": "2026-12-04T14:45:03.773000+00:00",
+   "edited": "2026-12-04T14:45:37.729000+00:00",
+   "content": "Lesser phoenixes are magical birds typically with fire or reincarnation themes.\n\nGreater phoenixes are massive chaos eating primordial fire elemental-esque creatures that are under the purview of Aurora (and kinda Deuc but that's foig). If one of these show up it's a real \"oh damn\" moment.",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/872606826657624116/1578421888055779503"
+  },
+  {
+   "id": "1578424185464684656",
+   "author_id": "1233523505006383184",
+   "author": "Edra",
+   "channel_id": "872606826657624116",
+   "channel": "scarlattan-theatre",
+   "ts": "2026-12-04T14:54:11.518000+00:00",
+   "edited": null,
+   "content": "They're made of chaos-eating fire so its safe to say they have a connection to Deucalion, but the Blaze itself is more often under the command of Aurora and phoenix are her symbology. The last time a Greater Phoenix was brought to the Prime it was through the actions of an Avatar of Aurora.",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/872606826657624116/1578424185464684656"
+  },
+  {
+   "id": "1578425006772195360",
+   "author_id": "1233523505006383184",
+   "author": "Edra",
+   "channel_id": "872606826657624116",
+   "channel": "scarlattan-theatre",
+   "ts": "2026-12-04T14:57:27.333000+00:00",
+   "edited": null,
+   "content": "Coelano tends the Blaze",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/872606826657624116/1578425006772195360"
+  },
+  {
+   "id": "1578425279909724251",
+   "author_id": "1233523505006383184",
+   "author": "Edra",
+   "channel_id": "872606826657624116",
+   "channel": "scarlattan-theatre",
+   "ts": "2026-12-04T14:58:32.454000+00:00",
+   "edited": null,
+   "content": "Aurora and Deucalion have given each other a lot, more than any other two Gods. They're Bloodsworn after all. That's probably a good direction on how to think about the Phoenixes.",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/872606826657624116/1578425279909724251"
   }
  ]
 }
