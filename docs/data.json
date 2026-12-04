@@ -17,10 +17,10 @@
   }
  ],
  "guild": "872599744793419776",
- "generated_at": "2026-12-04T16:00:04.922248+00:00",
+ "generated_at": "2026-12-04T17:00:06.047855+00:00",
  "refresh_hours": 6,
- "since_id": "1578430161211228270",
- "count": 1758,
+ "since_id": "1578455579704172717",
+ "count": 1765,
  "channels": {
   "north-of-new-thera": "874108288957034556",
   "scarlattan-theatre": "872606826657624116",
@@ -26673,6 +26673,117 @@
    "reply_to": null,
    "reply_excerpt": "",
    "url": "https://discord.com/channels/872599744793419776/872606826657624116/1578430161211228270"
+  },
+  {
+   "id": "1578445245602074728",
+   "author_id": "1233523505006383184",
+   "author": "Edra",
+   "channel_id": "872602471690797076",
+   "channel": "matsuhama-arena",
+   "ts": "2026-12-04T16:17:52.646000+00:00",
+   "edited": null,
+   "content": "what if a refrain gave impale?",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/872602471690797076/1578445245602074728"
+  },
+  {
+   "id": "1578445393497432141",
+   "author_id": "1233523505006383184",
+   "author": "Edra",
+   "channel_id": "872602471690797076",
+   "channel": "matsuhama-arena",
+   "ts": "2026-12-04T16:18:27.907000+00:00",
+   "edited": null,
+   "content": "true but it should bypass blindness because its music not a visual effect",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/872602471690797076/1578445393497432141"
+  },
+  {
+   "id": "1578447983022706930",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "872606826657624116",
+   "channel": "scarlattan-theatre",
+   "ts": "2026-12-04T16:28:45.298000+00:00",
+   "edited": null,
+   "content": "whati s happening",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/872606826657624116/1578447983022706930"
+  },
+  {
+   "id": "1578451748841070673",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "872606826657624116",
+   "channel": "scarlattan-theatre",
+   "ts": "2026-12-04T16:43:43.139000+00:00",
+   "edited": null,
+   "content": "no!",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/872606826657624116/1578451748841070673"
+  },
+  {
+   "id": "1578451759704055921",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "872606826657624116",
+   "channel": "scarlattan-theatre",
+   "ts": "2026-12-04T16:43:45.729000+00:00",
+   "edited": null,
+   "content": "i promised 24 hours of peace",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/872606826657624116/1578451759704055921"
+  },
+  {
+   "id": "1578451777819246652",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "872606826657624116",
+   "channel": "scarlattan-theatre",
+   "ts": "2026-12-04T16:43:50.048000+00:00",
+   "edited": null,
+   "content": "https://klipy.com/gifs/paz-white-flag",
+   "attachments": [],
+   "embeds": [
+    {
+     "title": "Paz White Flag Waving",
+     "desc": null,
+     "url": "https://klipy.com/gifs/paz-white-flag"
+    }
+   ],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/872606826657624116/1578451777819246652"
+  },
+  {
+   "id": "1578455579704172717",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "872606826657624116",
+   "channel": "scarlattan-theatre",
+   "ts": "2026-12-04T16:58:56.488000+00:00",
+   "edited": null,
+   "content": "I actually do not have any posts today",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/872606826657624116/1578455579704172717"
   }
  ]
 }
