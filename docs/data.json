@@ -17,10 +17,10 @@
   }
  ],
  "guild": "872599744793419776",
- "generated_at": "2026-12-07T04:00:05.729681+00:00",
+ "generated_at": "2026-12-07T05:00:08.189626+00:00",
  "refresh_hours": 6,
- "since_id": "1579193062566133895",
- "count": 1924,
+ "since_id": "1579350482781208629",
+ "count": 1926,
  "channels": {
   "north-of-new-thera": "874108288957034556",
   "scarlattan-theatre": "872606826657624116",
@@ -29175,6 +29175,36 @@
    "reply_to": null,
    "reply_excerpt": "",
    "url": "https://discord.com/channels/872599744793419776/874108288957034556/1579193062566133895"
+  },
+  {
+   "id": "1579349846773604484",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "1340099617722994729",
+   "channel": "feedback / QoL suggestions",
+   "ts": "2026-12-07T04:12:26.372000+00:00",
+   "edited": null,
+   "content": "I do think having to learn how to do renown etc is important and that it's much more healthy to actually do that gradually than just be blitzed to max always. Isildur's CD is also just one of many things that adds some texture to the game. If it was perfectly 23h45s or whatever then it would just be a no brainer every day to use it to insta cap.",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/1340099617722994729/1579349846773604484"
+  },
+  {
+   "id": "1579350482781208629",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "1340099617722994729",
+   "channel": "feedback / QoL suggestions",
+   "ts": "2026-12-07T04:14:58.008000+00:00",
+   "edited": null,
+   "content": "Also I've said this before but when renown (and similar systems) were turned into daily credits in 2020, IRE gave us all a very strict goal, which was that capping should take a couple of hours on average. In hindsight that was probably too restrictive, *however* the other games also just disregarded this and made it a complete triviality which is why we've always seemed to be a bit behind there.",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/1340099617722994729/1579350482781208629"
   }
  ]
 }
