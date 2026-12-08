@@ -17,10 +17,10 @@
   }
  ],
  "guild": "872599744793419776",
- "generated_at": "2026-12-08T21:00:05.478044+00:00",
+ "generated_at": "2026-12-08T22:00:06.735610+00:00",
  "refresh_hours": 6,
- "since_id": "1579957076808179783",
- "count": 2008,
+ "since_id": "1579977651274383362",
+ "count": 2012,
  "channels": {
   "north-of-new-thera": "874108288957034556",
   "scarlattan-theatre": "872606826657624116",
@@ -30435,6 +30435,66 @@
    "reply_to": null,
    "reply_excerpt": "",
    "url": "https://discord.com/channels/872599744793419776/874108288957034556/1579957076808179783"
+  },
+  {
+   "id": "1579973145585254431",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-12-08T21:29:12.389000+00:00",
+   "edited": null,
+   "content": "Ethaerla ofc has created instruments of torture",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1579973145585254431"
+  },
+  {
+   "id": "1579975793365221488",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-12-08T21:39:43.669000+00:00",
+   "edited": null,
+   "content": "noob",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1579975793365221488"
+  },
+  {
+   "id": "1579977224315211899",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-12-08T21:45:24.834000+00:00",
+   "edited": null,
+   "content": "I've only done that once",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1579977224315211899"
+  },
+  {
+   "id": "1579977651274383362",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-12-08T21:47:06.629000+00:00",
+   "edited": null,
+   "content": "My wrath is quite hard to incur",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1579977651274383362"
   }
  ]
 }
