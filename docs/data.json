@@ -17,10 +17,10 @@
   }
  ],
  "guild": "872599744793419776",
- "generated_at": "2026-12-09T16:00:04.865708+00:00",
+ "generated_at": "2026-12-09T17:00:05.348519+00:00",
  "refresh_hours": 6,
- "since_id": "1580043888352166012",
- "count": 2038,
+ "since_id": "1580259258019352770",
+ "count": 2039,
  "channels": {
   "north-of-new-thera": "874108288957034556",
   "scarlattan-theatre": "872606826657624116",
@@ -30891,6 +30891,21 @@
    "reply_to": null,
    "reply_excerpt": "",
    "url": "https://discord.com/channels/872599744793419776/874108288957034556/1580043888352166012"
+  },
+  {
+   "id": "1580259258019352770",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-12-09T16:26:06.909000+00:00",
+   "edited": null,
+   "content": "This is a public Discord with like 1000 people in, also Tlalaiad's job is to police stupid stuff so",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1580259258019352770"
   }
  ]
 }
