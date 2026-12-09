@@ -17,10 +17,10 @@
   }
  ],
  "guild": "872599744793419776",
- "generated_at": "2026-12-09T20:00:04.996216+00:00",
+ "generated_at": "2026-12-09T21:00:06.070696+00:00",
  "refresh_hours": 6,
- "since_id": "1580259258019352770",
- "count": 2039,
+ "since_id": "1580315845555650591",
+ "count": 2041,
  "channels": {
   "north-of-new-thera": "874108288957034556",
   "scarlattan-theatre": "872606826657624116",
@@ -30906,6 +30906,36 @@
    "reply_to": null,
    "reply_excerpt": "",
    "url": "https://discord.com/channels/872599744793419776/874108288957034556/1580259258019352770"
+  },
+  {
+   "id": "1580315822415417478",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "1340099617722994729",
+   "channel": "feedback / QoL suggestions",
+   "ts": "2026-12-09T20:10:52.912000+00:00",
+   "edited": null,
+   "content": "did someone say",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/1340099617722994729/1580315822415417478"
+  },
+  {
+   "id": "1580315845555650591",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "1340099617722994729",
+   "channel": "feedback / QoL suggestions",
+   "ts": "2026-12-09T20:10:58.429000+00:00",
+   "edited": null,
+   "content": "fewer vials in the game?????",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/1340099617722994729/1580315845555650591"
   }
  ]
 }
