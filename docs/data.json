@@ -17,10 +17,10 @@
   }
  ],
  "guild": "872599744793419776",
- "generated_at": "2026-12-09T02:00:06.020023+00:00",
+ "generated_at": "2026-12-09T03:00:05.901044+00:00",
  "refresh_hours": 6,
- "since_id": "1580040092330893443",
- "count": 2035,
+ "since_id": "1580043888352166012",
+ "count": 2038,
  "channels": {
   "north-of-new-thera": "874108288957034556",
   "scarlattan-theatre": "872606826657624116",
@@ -30846,6 +30846,51 @@
    "reply_to": null,
    "reply_excerpt": "",
    "url": "https://discord.com/channels/872599744793419776/874108288957034556/1580040092330893443"
+  },
+  {
+   "id": "1580041663110316134",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-12-09T02:01:28.240000+00:00",
+   "edited": null,
+   "content": "I don't have the full changelog in front of me but I'm gonna tag <@1233523505006383184>  in case he has something planned here already and to glance at the suggestion if not 😄",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1580041663110316134"
+  },
+  {
+   "id": "1580043876620832930",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-12-09T02:10:15.982000+00:00",
+   "edited": null,
+   "content": "I will be vanishing for 2 days after tonight",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1580043876620832930"
+  },
+  {
+   "id": "1580043888352166012",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-12-09T02:10:18.779000+00:00",
+   "edited": null,
+   "content": "So Ethaerla is in charge",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1580043888352166012"
   }
  ]
 }
