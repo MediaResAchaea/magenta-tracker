@@ -17,10 +17,10 @@
   }
  ],
  "guild": "872599744793419776",
- "generated_at": "2026-12-11T16:00:04.556852+00:00",
+ "generated_at": "2026-12-11T17:00:04.570785+00:00",
  "refresh_hours": 6,
- "since_id": "1580976394177880105",
- "count": 2078,
+ "since_id": "1580983045312487477",
+ "count": 2081,
  "channels": {
   "north-of-new-thera": "874108288957034556",
   "scarlattan-theatre": "872606826657624116",
@@ -31497,6 +31497,51 @@
    "reply_to": null,
    "reply_excerpt": "",
    "url": "https://discord.com/channels/872599744793419776/874108288957034556/1580976394177880105"
+  },
+  {
+   "id": "1580977894228893697",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-12-11T16:01:43.133000+00:00",
+   "edited": null,
+   "content": "<@1233523505006383184>",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1580977894228893697"
+  },
+  {
+   "id": "1580978587157143722",
+   "author_id": "1233523505006383184",
+   "author": "Edra",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-12-11T16:04:28.340000+00:00",
+   "edited": null,
+   "content": "Depends on what you consider the core gameplay loop. No new fields in BOON CONTEMPLATE, but there may be a new mechanic to gain boons, and some new information related to that in your wade status.",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1580978587157143722"
+  },
+  {
+   "id": "1580983045312487477",
+   "author_id": "1233523505006383184",
+   "author": "Edra",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-12-11T16:22:11.247000+00:00",
+   "edited": null,
+   "content": "I usually like leaving the little details to be discovered, but note that it only says damage from denizens",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1580983045312487477"
   }
  ]
 }
