@@ -17,10 +17,10 @@
   }
  ],
  "guild": "872599744793419776",
- "generated_at": "2026-12-11T15:00:04.391801+00:00",
+ "generated_at": "2026-12-11T16:00:04.556852+00:00",
  "refresh_hours": 6,
- "since_id": "1580953968526233722",
- "count": 2076,
+ "since_id": "1580976394177880105",
+ "count": 2078,
  "channels": {
   "north-of-new-thera": "874108288957034556",
   "scarlattan-theatre": "872606826657624116",
@@ -31467,6 +31467,36 @@
    "reply_to": null,
    "reply_excerpt": "",
    "url": "https://discord.com/channels/872599744793419776/874108288957034556/1580953968526233722"
+  },
+  {
+   "id": "1580976357586894879",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-12-11T15:55:36.769000+00:00",
+   "edited": null,
+   "content": "Hmm",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1580976357586894879"
+  },
+  {
+   "id": "1580976394177880105",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-12-11T15:55:45.493000+00:00",
+   "edited": null,
+   "content": "I guess now that the date of the update is out, we can do another preview???",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1580976394177880105"
   }
  ]
 }
