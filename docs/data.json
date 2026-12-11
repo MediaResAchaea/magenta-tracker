@@ -17,10 +17,10 @@
   }
  ],
  "guild": "872599744793419776",
- "generated_at": "2026-12-11T13:00:04.416302+00:00",
+ "generated_at": "2026-12-11T14:00:04.203636+00:00",
  "refresh_hours": 6,
- "since_id": "1580854761635319880",
- "count": 2070,
+ "since_id": "1580946466828976278",
+ "count": 2073,
  "channels": {
   "north-of-new-thera": "874108288957034556",
   "scarlattan-theatre": "872606826657624116",
@@ -31377,6 +31377,51 @@
    "reply_to": null,
    "reply_excerpt": "",
    "url": "https://discord.com/channels/872599744793419776/874108288957034556/1580854761635319880"
+  },
+  {
+   "id": "1580940112211214407",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-12-11T13:31:35.198000+00:00",
+   "edited": null,
+   "content": "Good morning (again)",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1580940112211214407"
+  },
+  {
+   "id": "1580945129014034433",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-12-11T13:51:31.297000+00:00",
+   "edited": null,
+   "content": "Ethaerla hasn't managed to ruin my day yet",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1580945129014034433"
+  },
+  {
+   "id": "1580946466828976278",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-12-11T13:56:50.257000+00:00",
+   "edited": null,
+   "content": "I'm manifesting the day I want to have",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1580946466828976278"
   }
  ]
 }
