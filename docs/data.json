@@ -17,10 +17,10 @@
   }
  ],
  "guild": "872599744793419776",
- "generated_at": "2026-12-11T14:00:04.203636+00:00",
+ "generated_at": "2026-12-11T15:00:04.391801+00:00",
  "refresh_hours": 6,
- "since_id": "1580946466828976278",
- "count": 2073,
+ "since_id": "1580953968526233722",
+ "count": 2076,
  "channels": {
   "north-of-new-thera": "874108288957034556",
   "scarlattan-theatre": "872606826657624116",
@@ -31422,6 +31422,51 @@
    "reply_to": null,
    "reply_excerpt": "",
    "url": "https://discord.com/channels/872599744793419776/874108288957034556/1580946466828976278"
+  },
+  {
+   "id": "1580953140876812360",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-12-11T14:23:21.474000+00:00",
+   "edited": null,
+   "content": "Unfortunately I may have to write a second post about something else today",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1580953140876812360"
+  },
+  {
+   "id": "1580953941561184297",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-12-11T14:26:32.372000+00:00",
+   "edited": null,
+   "content": "I do know what the next playable race will be!",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1580953941561184297"
+  },
+  {
+   "id": "1580953968526233722",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-12-11T14:26:38.801000+00:00",
+   "edited": null,
+   "content": "<:hmm:599644997364744244>",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1580953968526233722"
   }
  ]
 }
