@@ -17,10 +17,10 @@
   }
  ],
  "guild": "872599744793419776",
- "generated_at": "2026-12-12T05:00:04.725060+00:00",
+ "generated_at": "2026-12-12T06:00:04.428195+00:00",
  "refresh_hours": 6,
- "since_id": "1581122025282601001",
- "count": 2085,
+ "since_id": "1581180497092943957",
+ "count": 2088,
  "channels": {
   "north-of-new-thera": "874108288957034556",
   "scarlattan-theatre": "872606826657624116",
@@ -31602,6 +31602,51 @@
    "reply_to": null,
    "reply_excerpt": "",
    "url": "https://discord.com/channels/872599744793419776/874108288957034556/1581122025282601001"
+  },
+  {
+   "id": "1581180071891308699",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-12-12T05:25:06.044000+00:00",
+   "edited": null,
+   "content": "<:ictihmm:1372974273412599929>",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1581180071891308699"
+  },
+  {
+   "id": "1581180450917974088",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-12-12T05:26:36.411000+00:00",
+   "edited": null,
+   "content": "Yeah I did the intro story to get my omnium folio",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1581180450917974088"
+  },
+  {
+   "id": "1581180497092943957",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-12-12T05:26:47.420000+00:00",
+   "edited": null,
+   "content": "It was pretty fun but idk how much I want to keep playing it",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1581180497092943957"
   }
  ]
 }
