@@ -17,10 +17,10 @@
   }
  ],
  "guild": "872599744793419776",
- "generated_at": "2026-12-12T18:00:04.808080+00:00",
+ "generated_at": "2026-12-12T19:00:04.872800+00:00",
  "refresh_hours": 6,
- "since_id": "1581362925887553550",
- "count": 2140,
+ "since_id": "1581371230974509077",
+ "count": 2143,
  "channels": {
   "north-of-new-thera": "874108288957034556",
   "scarlattan-theatre": "872606826657624116",
@@ -32433,6 +32433,51 @@
    "reply_to": null,
    "reply_excerpt": "",
    "url": "https://discord.com/channels/872599744793419776/874108288957034556/1581362925887553550"
+  },
+  {
+   "id": "1581371164432007249",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "872606826657624116",
+   "channel": "scarlattan-theatre",
+   "ts": "2026-12-12T18:04:26.056000+00:00",
+   "edited": "2026-12-12T18:04:34.579000+00:00",
+   "content": "Oh the ||lol||one is fantastic\nYou are inspirational\nThe world needs more carnelian",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/872606826657624116/1581371164432007249"
+  },
+  {
+   "id": "1581371222955139235",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "872606826657624116",
+   "channel": "scarlattan-theatre",
+   "ts": "2026-12-12T18:04:40.009000+00:00",
+   "edited": null,
+   "content": "This was one of my more recent conversations with Val",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/872606826657624116/1581371222955139235"
+  },
+  {
+   "id": "1581371230974509077",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "872606826657624116",
+   "channel": "scarlattan-theatre",
+   "ts": "2026-12-12T18:04:41.921000+00:00",
+   "edited": null,
+   "content": "She is superb",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/872606826657624116/1581371230974509077"
   }
  ]
 }
