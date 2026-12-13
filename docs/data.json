@@ -17,10 +17,10 @@
   }
  ],
  "guild": "872599744793419776",
- "generated_at": "2026-12-13T22:00:04.932281+00:00",
+ "generated_at": "2026-12-13T23:00:04.776217+00:00",
  "refresh_hours": 6,
- "since_id": "1581786028128206859",
- "count": 2154,
+ "since_id": "1581797737328812113",
+ "count": 2156,
  "channels": {
   "north-of-new-thera": "874108288957034556",
   "scarlattan-theatre": "872606826657624116",
@@ -32643,6 +32643,36 @@
    "reply_to": null,
    "reply_excerpt": "",
    "url": "https://discord.com/channels/872599744793419776/872606826657624116/1581786028128206859"
+  },
+  {
+   "id": "1581797700586971159",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "872602471690797076",
+   "channel": "matsuhama-arena",
+   "ts": "2026-12-13T22:19:20.200000+00:00",
+   "edited": null,
+   "content": "you'll get 2 days usually to do censures/endorses",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/872602471690797076/1581797700586971159"
+  },
+  {
+   "id": "1581797737328812113",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "872602471690797076",
+   "channel": "matsuhama-arena",
+   "ts": "2026-12-13T22:19:28.960000+00:00",
+   "edited": null,
+   "content": "but some reports will ofc not need input so will just be handled regardless i think",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/872602471690797076/1581797737328812113"
   }
  ]
 }
