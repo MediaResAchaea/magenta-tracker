@@ -17,10 +17,10 @@
   }
  ],
  "guild": "872599744793419776",
- "generated_at": "2026-12-13T20:00:04.513952+00:00",
+ "generated_at": "2026-12-13T21:00:04.965667+00:00",
  "refresh_hours": 6,
- "since_id": "1581485638996332567",
- "count": 2150,
+ "since_id": "1581766552938745999",
+ "count": 2151,
  "channels": {
   "north-of-new-thera": "874108288957034556",
   "scarlattan-theatre": "872606826657624116",
@@ -32583,6 +32583,21 @@
    "reply_to": null,
    "reply_excerpt": "",
    "url": "https://discord.com/channels/872599744793419776/874108288957034556/1581485638996332567"
+  },
+  {
+   "id": "1581766552938745999",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "1518055855730327692",
+   "channel": "lupine-hunting-grounds",
+   "ts": "2026-12-13T20:15:34.022000+00:00",
+   "edited": null,
+   "content": "You are ahead of your time targetting shipmates. Their day is coming. 🔪",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/1518055855730327692/1581766552938745999"
   }
  ]
 }
