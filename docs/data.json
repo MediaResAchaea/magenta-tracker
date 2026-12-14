@@ -17,10 +17,10 @@
   }
  ],
  "guild": "872599744793419776",
- "generated_at": "2026-12-14T00:00:04.773459+00:00",
+ "generated_at": "2026-12-14T01:00:05.528661+00:00",
  "refresh_hours": 6,
- "since_id": "1581797737328812113",
- "count": 2156,
+ "since_id": "1581831029767802985",
+ "count": 2158,
  "channels": {
   "north-of-new-thera": "874108288957034556",
   "scarlattan-theatre": "872606826657624116",
@@ -32673,6 +32673,36 @@
    "reply_to": null,
    "reply_excerpt": "",
    "url": "https://discord.com/channels/872599744793419776/872602471690797076/1581797737328812113"
+  },
+  {
+   "id": "1581825711973335111",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-12-14T00:10:38.635000+00:00",
+   "edited": null,
+   "content": "We can probably block guides from turning off ct but I would also suggest CLs remove anyone who does that while on duty",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1581825711973335111"
+  },
+  {
+   "id": "1581831029767802985",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-12-14T00:31:46.496000+00:00",
+   "edited": null,
+   "content": "Just pure muscle memory for me, I haven't logged into Avalon for 12 years for example but could probably walk end to end of the continent blind",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1581831029767802985"
   }
  ]
 }
