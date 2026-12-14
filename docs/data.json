@@ -17,10 +17,10 @@
   }
  ],
  "guild": "872599744793419776",
- "generated_at": "2026-12-14T01:00:05.528661+00:00",
+ "generated_at": "2026-12-14T02:00:04.992008+00:00",
  "refresh_hours": 6,
- "since_id": "1581831029767802985",
- "count": 2158,
+ "since_id": "1581840158037377059",
+ "count": 2160,
  "channels": {
   "north-of-new-thera": "874108288957034556",
   "scarlattan-theatre": "872606826657624116",
@@ -32703,6 +32703,36 @@
    "reply_to": null,
    "reply_excerpt": "",
    "url": "https://discord.com/channels/872599744793419776/874108288957034556/1581831029767802985"
+  },
+  {
+   "id": "1581839508671045824",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-12-14T01:05:28.024000+00:00",
+   "edited": null,
+   "content": "the resolution broke on the map but if you download it and open it locally it is fine",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1581839508671045824"
+  },
+  {
+   "id": "1581840158037377059",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-12-14T01:08:02.845000+00:00",
+   "edited": null,
+   "content": "Yeah I will try and get Jeremy to fix it",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1581840158037377059"
   }
  ]
 }
