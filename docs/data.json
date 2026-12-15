@@ -17,10 +17,10 @@
   }
  ],
  "guild": "872599744793419776",
- "generated_at": "2026-12-15T22:00:06.196087+00:00",
+ "generated_at": "2026-12-15T23:00:05.419595+00:00",
  "refresh_hours": 6,
- "since_id": "1582499177177415832",
- "count": 2308,
+ "since_id": "1582519661487063194",
+ "count": 2310,
  "channels": {
   "north-of-new-thera": "874108288957034556",
   "scarlattan-theatre": "872606826657624116",
@@ -34965,6 +34965,36 @@
    "reply_to": null,
    "reply_excerpt": "",
    "url": "https://discord.com/channels/872599744793419776/1518055855730327692/1582499177177415832"
+  },
+  {
+   "id": "1582519338743636099",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "872606826657624116",
+   "channel": "scarlattan-theatre",
+   "ts": "2026-12-15T22:06:52.144000+00:00",
+   "edited": null,
+   "content": "Oniar helpedit when",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/872606826657624116/1582519338743636099"
+  },
+  {
+   "id": "1582519661487063194",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "1518055855730327692",
+   "channel": "lupine-hunting-grounds",
+   "ts": "2026-12-15T22:08:09.092000+00:00",
+   "edited": null,
+   "content": "The tyranny of bugdel is over! Please delete bugs that are already fixed!",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/1518055855730327692/1582519661487063194"
   }
  ]
 }
