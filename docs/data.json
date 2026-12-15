@@ -17,10 +17,10 @@
   }
  ],
  "guild": "872599744793419776",
- "generated_at": "2026-12-15T15:00:07.027083+00:00",
+ "generated_at": "2026-12-15T16:00:05.153795+00:00",
  "refresh_hours": 6,
- "since_id": "1582350494746149006",
- "count": 2245,
+ "since_id": "1582418987080486935",
+ "count": 2247,
  "channels": {
   "north-of-new-thera": "874108288957034556",
   "scarlattan-theatre": "872606826657624116",
@@ -34020,6 +34020,36 @@
    "reply_to": null,
    "reply_excerpt": "",
    "url": "https://discord.com/channels/872599744793419776/872602471690797076/1582350494746149006"
+  },
+  {
+   "id": "1582418809522757653",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "872602471690797076",
+   "channel": "matsuhama-arena",
+   "ts": "2026-12-15T15:27:24.110000+00:00",
+   "edited": null,
+   "content": "Remember that classlead commenting ends tonight if you have opinions, don't rely on the Discord threads as only Tarakin and I read those",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/872602471690797076/1582418809522757653"
+  },
+  {
+   "id": "1582418987080486935",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "872602471690797076",
+   "channel": "matsuhama-arena",
+   "ts": "2026-12-15T15:28:06.443000+00:00",
+   "edited": null,
+   "content": "Yes I think so Mystor",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/872602471690797076/1582418987080486935"
   }
  ]
 }
