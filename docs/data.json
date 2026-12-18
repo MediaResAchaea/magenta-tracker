@@ -17,10 +17,10 @@
   }
  ],
  "guild": "872599744793419776",
- "generated_at": "2026-12-18T02:00:04.473119+00:00",
+ "generated_at": "2026-12-18T03:00:05.494381+00:00",
  "refresh_hours": 6,
- "since_id": "1583285730367774851",
- "count": 2399,
+ "since_id": "1583306651648139336",
+ "count": 2403,
  "channels": {
   "north-of-new-thera": "874108288957034556",
   "scarlattan-theatre": "872606826657624116",
@@ -36330,6 +36330,66 @@
    "reply_to": null,
    "reply_excerpt": "",
    "url": "https://discord.com/channels/872599744793419776/872602471690797076/1583285730367774851"
+  },
+  {
+   "id": "1583305006457819308",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "872602471690797076",
+   "channel": "matsuhama-arena",
+   "ts": "2026-12-18T02:08:49.924000+00:00",
+   "edited": null,
+   "content": "Excuse me",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/872602471690797076/1583305006457819308"
+  },
+  {
+   "id": "1583305031967314064",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "872602471690797076",
+   "channel": "matsuhama-arena",
+   "ts": "2026-12-18T02:08:56.006000+00:00",
+   "edited": null,
+   "content": "Ruining the game is my job and I have the emails and reddit threads to prove it",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/872602471690797076/1583305031967314064"
+  },
+  {
+   "id": "1583306636557160472",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "872602471690797076",
+   "channel": "matsuhama-arena",
+   "ts": "2026-12-18T02:15:18.570000+00:00",
+   "edited": null,
+   "content": "Tbf we haven't had a good reddit thread in a while",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/872602471690797076/1583306636557160472"
+  },
+  {
+   "id": "1583306651648139336",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "872602471690797076",
+   "channel": "matsuhama-arena",
+   "ts": "2026-12-18T02:15:22.168000+00:00",
+   "edited": null,
+   "content": "Which is a good thing",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/872602471690797076/1583306651648139336"
   }
  ]
 }
