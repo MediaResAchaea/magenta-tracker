@@ -17,10 +17,10 @@
   }
  ],
  "guild": "872599744793419776",
- "generated_at": "2026-12-18T18:00:04.308148+00:00",
+ "generated_at": "2026-12-18T19:00:05.047321+00:00",
  "refresh_hours": 6,
- "since_id": "1583540415490162732",
- "count": 2473,
+ "since_id": "1583548530386010407",
+ "count": 2475,
  "channels": {
   "north-of-new-thera": "874108288957034556",
   "scarlattan-theatre": "872606826657624116",
@@ -37464,6 +37464,42 @@
    "reply_to": null,
    "reply_excerpt": "",
    "url": "https://discord.com/channels/872599744793419776/872606826657624116/1583540415490162732"
+  },
+  {
+   "id": "1583548320616288357",
+   "author_id": "1233523505006383184",
+   "author": "Edra",
+   "channel_id": "872606826657624116",
+   "channel": "scarlattan-theatre",
+   "ts": "2026-12-18T18:15:40.540000+00:00",
+   "edited": null,
+   "content": "https://klipy.com/gifs/bill-hicks-mic-tap",
+   "attachments": [],
+   "embeds": [
+    {
+     "title": "Bill Hicks: Mic Test - Testing 1, 2, 3",
+     "desc": null,
+     "url": "https://klipy.com/gifs/bill-hicks-mic-tap"
+    }
+   ],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/872606826657624116/1583548320616288357"
+  },
+  {
+   "id": "1583548530386010407",
+   "author_id": "1233523505006383184",
+   "author": "Edra",
+   "channel_id": "872606826657624116",
+   "channel": "scarlattan-theatre",
+   "ts": "2026-12-18T18:16:30.553000+00:00",
+   "edited": null,
+   "content": "Hmm. Weird",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/872606826657624116/1583548530386010407"
   }
  ]
 }
