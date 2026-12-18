@@ -17,10 +17,10 @@
   }
  ],
  "guild": "872599744793419776",
- "generated_at": "2026-12-18T21:00:04.533808+00:00",
+ "generated_at": "2026-12-18T22:00:04.600431+00:00",
  "refresh_hours": 6,
- "since_id": "1583583860455899339",
- "count": 2489,
+ "since_id": "1583599483000983802",
+ "count": 2493,
  "channels": {
   "north-of-new-thera": "874108288957034556",
   "scarlattan-theatre": "872606826657624116",
@@ -37710,6 +37710,72 @@
    "reply_to": null,
    "reply_excerpt": "",
    "url": "https://discord.com/channels/872599744793419776/874108288957034556/1583583860455899339"
+  },
+  {
+   "id": "1583594475547140260",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-12-18T21:19:04.733000+00:00",
+   "edited": null,
+   "content": "tbh",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1583594475547140260"
+  },
+  {
+   "id": "1583594484279677010",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-12-18T21:19:06.815000+00:00",
+   "edited": null,
+   "content": "there is a death set too",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1583594484279677010"
+  },
+  {
+   "id": "1583594518786211891",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-12-18T21:19:15.042000+00:00",
+   "edited": null,
+   "content": "and an elemental set",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1583594518786211891"
+  },
+  {
+   "id": "1583599483000983802",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-12-18T21:38:58.603000+00:00",
+   "edited": null,
+   "content": "https://klipy.com/gifs/waiting-waiting-patiently-31",
+   "attachments": [],
+   "embeds": [
+    {
+     "title": "Homer Simpson Waiting Impatiently",
+     "desc": null,
+     "url": "https://klipy.com/gifs/waiting-waiting-patiently-31"
+    }
+   ],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1583599483000983802"
   }
  ]
 }
