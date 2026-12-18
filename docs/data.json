@@ -17,10 +17,10 @@
   }
  ],
  "guild": "872599744793419776",
- "generated_at": "2026-12-18T17:00:05.061600+00:00",
+ "generated_at": "2026-12-18T18:00:04.308148+00:00",
  "refresh_hours": 6,
- "since_id": "1583529004009263266",
- "count": 2469,
+ "since_id": "1583540415490162732",
+ "count": 2473,
  "channels": {
   "north-of-new-thera": "874108288957034556",
   "scarlattan-theatre": "872606826657624116",
@@ -37404,6 +37404,66 @@
    "reply_to": null,
    "reply_excerpt": "",
    "url": "https://discord.com/channels/872599744793419776/872606826657624116/1583529004009263266"
+  },
+  {
+   "id": "1583529433434820680",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "872606826657624116",
+   "channel": "scarlattan-theatre",
+   "ts": "2026-12-18T17:00:37.485000+00:00",
+   "edited": null,
+   "content": "technically 2",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/872606826657624116/1583529433434820680"
+  },
+  {
+   "id": "1583529460433420420",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "872606826657624116",
+   "channel": "scarlattan-theatre",
+   "ts": "2026-12-18T17:00:43.922000+00:00",
+   "edited": null,
+   "content": "we have an ire discord and a garden discord",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/872606826657624116/1583529460433420420"
+  },
+  {
+   "id": "1583529915653955760",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "872606826657624116",
+   "channel": "scarlattan-theatre",
+   "ts": "2026-12-18T17:02:32.455000+00:00",
+   "edited": null,
+   "content": "She has rotating nicknames in the other one too",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/872606826657624116/1583529915653955760"
+  },
+  {
+   "id": "1583540415490162732",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "872606826657624116",
+   "channel": "scarlattan-theatre",
+   "ts": "2026-12-18T17:44:15.811000+00:00",
+   "edited": null,
+   "content": "This wasn't even to you!",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/872606826657624116/1583540415490162732"
   }
  ]
 }
