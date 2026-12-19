@@ -17,10 +17,10 @@
   }
  ],
  "guild": "872599744793419776",
- "generated_at": "2026-12-18T23:00:04.356081+00:00",
+ "generated_at": "2026-12-19T00:00:04.369951+00:00",
  "refresh_hours": 6,
- "since_id": "1583599483000983802",
- "count": 2493,
+ "since_id": "1583634149153972257",
+ "count": 2495,
  "channels": {
   "north-of-new-thera": "874108288957034556",
   "scarlattan-theatre": "872606826657624116",
@@ -37776,6 +37776,36 @@
    "reply_to": null,
    "reply_excerpt": "",
    "url": "https://discord.com/channels/872599744793419776/874108288957034556/1583599483000983802"
+  },
+  {
+   "id": "1583621488429502465",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "872602471690797076",
+   "channel": "matsuhama-arena",
+   "ts": "2026-12-18T23:06:25.106000+00:00",
+   "edited": null,
+   "content": "To Zanarkand an eternal classic but I also listen to a 5 hour repeat of the Besaid ambience to relax sometimes",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/872602471690797076/1583621488429502465"
+  },
+  {
+   "id": "1583634149153972257",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "872606826657624116",
+   "channel": "scarlattan-theatre",
+   "ts": "2026-12-18T23:56:43.658000+00:00",
+   "edited": null,
+   "content": "i appreciate that that was a bit of a long cutscene but i hope that it will have been worth it once the update is out!",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/872606826657624116/1583634149153972257"
   }
  ]
 }
