@@ -17,10 +17,10 @@
   }
  ],
  "guild": "872599744793419776",
- "generated_at": "2026-12-19T16:00:04.798187+00:00",
+ "generated_at": "2026-12-19T17:00:04.447877+00:00",
  "refresh_hours": 6,
- "since_id": "1583781152995540993",
- "count": 2518,
+ "since_id": "1583888049308442744",
+ "count": 2521,
  "channels": {
   "north-of-new-thera": "874108288957034556",
   "scarlattan-theatre": "872606826657624116",
@@ -38157,6 +38157,51 @@
    "reply_to": null,
    "reply_excerpt": "",
    "url": "https://discord.com/channels/872599744793419776/872606826657624116/1583781152995540993"
+  },
+  {
+   "id": "1583887439544590347",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-12-19T16:43:12.793000+00:00",
+   "edited": null,
+   "content": "These order skills should generally have 0 mechanical impact or pvp related stuff btw. Just pure rp/flavour skill",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1583887439544590347"
+  },
+  {
+   "id": "1583887626140909669",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-12-19T16:43:57.281000+00:00",
+   "edited": null,
+   "content": "Whether other gods want to spend the huge amount of time making one is up to them but a lot of the orders already have some pseudo variations of this in various capacities",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1583887626140909669"
+  },
+  {
+   "id": "1583888049308442744",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-12-19T16:45:38.172000+00:00",
+   "edited": null,
+   "content": "Yeah most of the orders there have something on their order item",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1583888049308442744"
   }
  ]
 }
