@@ -17,10 +17,10 @@
   }
  ],
  "guild": "872599744793419776",
- "generated_at": "2026-12-19T04:00:04.509113+00:00",
+ "generated_at": "2026-12-19T05:00:04.568505+00:00",
  "refresh_hours": 6,
- "since_id": "1583681702193143879",
- "count": 2513,
+ "since_id": "1583710048155344968",
+ "count": 2516,
  "channels": {
   "north-of-new-thera": "874108288957034556",
   "scarlattan-theatre": "872606826657624116",
@@ -38082,6 +38082,51 @@
    "reply_to": null,
    "reply_excerpt": "",
    "url": "https://discord.com/channels/872599744793419776/874108288957034556/1583681702193143879"
+  },
+  {
+   "id": "1583703832003879138",
+   "author_id": "1233523505006383184",
+   "author": "Edra",
+   "channel_id": "1518055855730327692",
+   "channel": "lupine-hunting-grounds",
+   "ts": "2026-12-19T04:33:37.344000+00:00",
+   "edited": "2026-12-19T04:33:44.320000+00:00",
+   "content": "I laughed when I noticed your wolf costume overrides the Avatar description 😄",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/1518055855730327692/1583703832003879138"
+  },
+  {
+   "id": "1583704301027721297",
+   "author_id": "1233523505006383184",
+   "author": "Edra",
+   "channel_id": "1518055855730327692",
+   "channel": "lupine-hunting-grounds",
+   "ts": "2026-12-19T04:35:29.168000+00:00",
+   "edited": "2026-12-19T04:35:39.726000+00:00",
+   "content": "Icti thought at first glance we might've set the wrong avatar description for Raclawice 👀",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/1518055855730327692/1583704301027721297"
+  },
+  {
+   "id": "1583710048155344968",
+   "author_id": "1233523505006383184",
+   "author": "Edra",
+   "channel_id": "1518055855730327692",
+   "channel": "lupine-hunting-grounds",
+   "ts": "2026-12-19T04:58:19.390000+00:00",
+   "edited": null,
+   "content": "You can resume it as normal",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/1518055855730327692/1583710048155344968"
   }
  ]
 }
