@@ -17,10 +17,10 @@
   }
  ],
  "guild": "872599744793419776",
- "generated_at": "2026-12-19T23:00:04.675870+00:00",
+ "generated_at": "2026-12-20T00:00:04.369712+00:00",
  "refresh_hours": 6,
- "since_id": "1583956394107867257",
- "count": 2527,
+ "since_id": "1583990131889807434",
+ "count": 2528,
  "channels": {
   "north-of-new-thera": "874108288957034556",
   "scarlattan-theatre": "872606826657624116",
@@ -38292,6 +38292,21 @@
    "reply_to": null,
    "reply_excerpt": "",
    "url": "https://discord.com/channels/872599744793419776/872606826657624116/1583956394107867257"
+  },
+  {
+   "id": "1583990131889807434",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-12-19T23:31:16.556000+00:00",
+   "edited": null,
+   "content": "Fair warning though there is a very very high bar for new races",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1583990131889807434"
   }
  ]
 }
