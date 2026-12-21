@@ -17,10 +17,10 @@
   }
  ],
  "guild": "872599744793419776",
- "generated_at": "2026-12-21T02:00:04.852213+00:00",
+ "generated_at": "2026-12-21T03:00:06.519069+00:00",
  "refresh_hours": 6,
- "since_id": "1584386803560091669",
- "count": 2541,
+ "since_id": "1584391559816679527",
+ "count": 2542,
  "channels": {
   "north-of-new-thera": "874108288957034556",
   "scarlattan-theatre": "872606826657624116",
@@ -38514,6 +38514,21 @@
    "reply_to": null,
    "reply_excerpt": "",
    "url": "https://discord.com/channels/872599744793419776/872606826657624116/1584386803560091669"
+  },
+  {
+   "id": "1584391559816679527",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-12-21T02:06:24.432000+00:00",
+   "edited": null,
+   "content": "I find it highly offensive to see majestic meese traded around like mere cattle",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1584391559816679527"
   }
  ]
 }
