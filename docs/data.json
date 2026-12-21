@@ -17,10 +17,10 @@
   }
  ],
  "guild": "872599744793419776",
- "generated_at": "2026-12-21T01:00:04.658537+00:00",
+ "generated_at": "2026-12-21T02:00:04.852213+00:00",
  "refresh_hours": 6,
- "since_id": "1584370098599366729",
- "count": 2537,
+ "since_id": "1584386803560091669",
+ "count": 2541,
  "channels": {
   "north-of-new-thera": "874108288957034556",
   "scarlattan-theatre": "872606826657624116",
@@ -38454,6 +38454,66 @@
    "reply_to": null,
    "reply_excerpt": "",
    "url": "https://discord.com/channels/872599744793419776/874108288957034556/1584370098599366729"
+  },
+  {
+   "id": "1584381402693247128",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "872602471690797076",
+   "channel": "matsuhama-arena",
+   "ts": "2026-12-21T01:26:02.785000+00:00",
+   "edited": null,
+   "content": "I did not know about this page",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/872602471690797076/1584381402693247128"
+  },
+  {
+   "id": "1584381424184721542",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "872602471690797076",
+   "channel": "matsuhama-arena",
+   "ts": "2026-12-21T01:26:07.909000+00:00",
+   "edited": null,
+   "content": "",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/872602471690797076/1584381424184721542"
+  },
+  {
+   "id": "1584381492522651690",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "872602471690797076",
+   "channel": "matsuhama-arena",
+   "ts": "2026-12-21T01:26:24.202000+00:00",
+   "edited": null,
+   "content": "He knows I was paying attention because i was mocking him in the garden discord",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/872602471690797076/1584381492522651690"
+  },
+  {
+   "id": "1584386803560091669",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "872606826657624116",
+   "channel": "scarlattan-theatre",
+   "ts": "2026-12-21T01:47:30.452000+00:00",
+   "edited": null,
+   "content": "I could maybe get behind the first message being shown or something to indicate Happenings. But I will keep thinking about it",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/872606826657624116/1584386803560091669"
   }
  ]
 }
