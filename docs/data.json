@@ -17,10 +17,10 @@
   }
  ],
  "guild": "872599744793419776",
- "generated_at": "2026-12-21T08:00:04.501817+00:00",
+ "generated_at": "2026-12-21T09:00:04.690408+00:00",
  "refresh_hours": 6,
- "since_id": "1584480295141507074",
- "count": 2544,
+ "since_id": "1584480360249561150",
+ "count": 2545,
  "channels": {
   "north-of-new-thera": "874108288957034556",
   "scarlattan-theatre": "872606826657624116",
@@ -38559,6 +38559,21 @@
    "reply_to": null,
    "reply_excerpt": "",
    "url": "https://discord.com/channels/872599744793419776/874108288957034556/1584480295141507074"
+  },
+  {
+   "id": "1584480360249561150",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-12-21T07:59:16.105000+00:00",
+   "edited": null,
+   "content": "How many days of ictmas are we on",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1584480360249561150"
   }
  ]
 }
