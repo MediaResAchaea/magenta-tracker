@@ -17,10 +17,10 @@
   }
  ],
  "guild": "872599744793419776",
- "generated_at": "2026-12-20T23:00:04.541540+00:00",
+ "generated_at": "2026-12-21T00:00:04.784008+00:00",
  "refresh_hours": 6,
- "since_id": "1584319112358662307",
- "count": 2533,
+ "since_id": "1584355931938885653",
+ "count": 2536,
  "channels": {
   "north-of-new-thera": "874108288957034556",
   "scarlattan-theatre": "872606826657624116",
@@ -38394,6 +38394,51 @@
    "reply_to": null,
    "reply_excerpt": "",
    "url": "https://discord.com/channels/872599744793419776/872606826657624116/1584319112358662307"
+  },
+  {
+   "id": "1584355626442555393",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-12-20T23:43:37.248000+00:00",
+   "edited": null,
+   "content": "It is not intended, yeah.",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1584355626442555393"
+  },
+  {
+   "id": "1584355730847178825",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-12-20T23:44:02.140000+00:00",
+   "edited": null,
+   "content": "We'll fix it soon",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1584355730847178825"
+  },
+  {
+   "id": "1584355931938885653",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-12-20T23:44:50.084000+00:00",
+   "edited": null,
+   "content": "Moppet will go back to being usable repeatedly if you have multiple of different bosses. But multiple of same boss won't",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1584355931938885653"
   }
  ]
 }
