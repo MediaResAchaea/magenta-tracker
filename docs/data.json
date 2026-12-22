@@ -17,10 +17,10 @@
   }
  ],
  "guild": "872599744793419776",
- "generated_at": "2026-12-22T10:00:05.113466+00:00",
+ "generated_at": "2026-12-22T11:00:05.028932+00:00",
  "refresh_hours": 6,
- "since_id": "1584772298156806238",
- "count": 2673,
+ "since_id": "1584878159591907389",
+ "count": 2675,
  "channels": {
   "north-of-new-thera": "874108288957034556",
   "scarlattan-theatre": "872606826657624116",
@@ -40518,6 +40518,36 @@
    "reply_to": null,
    "reply_excerpt": "",
    "url": "https://discord.com/channels/872599744793419776/874108288957034556/1584772298156806238"
+  },
+  {
+   "id": "1584878056877723740",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "872606826657624116",
+   "channel": "scarlattan-theatre",
+   "ts": "2026-12-22T10:19:34.370000+00:00",
+   "edited": null,
+   "content": "It's not because of it being anachronistic, it's because Achaea derives from UK terms and we do not call un-fizzy lemonade here lemonade. Lemonade is always fizzy. Lemon squash is the non-carbonated version.",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/872606826657624116/1584878056877723740"
+  },
+  {
+   "id": "1584878159591907389",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "872606826657624116",
+   "channel": "scarlattan-theatre",
+   "ts": "2026-12-22T10:19:58.859000+00:00",
+   "edited": null,
+   "content": "That being said I also don't think that rule is particularly a pillar of the game either, I can consider relaxing it 😄",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/872606826657624116/1584878159591907389"
   }
  ]
 }
