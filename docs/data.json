@@ -17,10 +17,10 @@
   }
  ],
  "guild": "872599744793419776",
- "generated_at": "2026-12-25T21:00:31.225952+00:00",
+ "generated_at": "2026-12-25T22:00:41.069980+00:00",
  "refresh_hours": 6,
- "since_id": "1585994045828636793",
- "count": 2745,
+ "since_id": "1586134259100422167",
+ "count": 2746,
  "channels": {
   "north-of-new-thera": "874108288957034556",
   "scarlattan-theatre": "872606826657624116",
@@ -41622,6 +41622,21 @@
    "reply_to": null,
    "reply_excerpt": "",
    "url": "https://discord.com/channels/872599744793419776/1518055855730327692/1585994045828636793"
+  },
+  {
+   "id": "1586134259100422167",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "1518055855730327692",
+   "channel": "lupine-hunting-grounds",
+   "ts": "2026-12-25T21:31:16.319000+00:00",
+   "edited": null,
+   "content": "That is intended. It doesn't stop you getting nausea, it just stops the ticks.",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/1518055855730327692/1586134259100422167"
   }
  ]
 }
