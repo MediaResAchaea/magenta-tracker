@@ -17,10 +17,10 @@
   }
  ],
  "guild": "872599744793419776",
- "generated_at": "2026-12-25T12:00:08.115496+00:00",
+ "generated_at": "2026-12-25T13:00:06.276993+00:00",
  "refresh_hours": 6,
- "since_id": "1585827232285335634",
- "count": 2744,
+ "since_id": "1585994045828636793",
+ "count": 2745,
  "channels": {
   "north-of-new-thera": "874108288957034556",
   "scarlattan-theatre": "872606826657624116",
@@ -41607,6 +41607,21 @@
    "reply_to": null,
    "reply_excerpt": "",
    "url": "https://discord.com/channels/872599744793419776/874108288957034556/1585827232285335634"
+  },
+  {
+   "id": "1585994045828636793",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "1518055855730327692",
+   "channel": "lupine-hunting-grounds",
+   "ts": "2026-12-25T12:14:06.870000+00:00",
+   "edited": null,
+   "content": "iirc the Miramar retaliation scales with damage intake + can crit etc. it is very op when played around",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/1518055855730327692/1585994045828636793"
   }
  ]
 }
