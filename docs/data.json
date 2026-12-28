@@ -17,10 +17,10 @@
   }
  ],
  "guild": "872599744793419776",
- "generated_at": "2026-12-28T14:04:57.998347+00:00",
+ "generated_at": "2026-12-28T15:00:17.189390+00:00",
  "refresh_hours": 6,
- "since_id": "1587079861711933461",
- "count": 2750,
+ "since_id": "1587122318629540000",
+ "count": 2754,
  "channels": {
   "north-of-new-thera": "874108288957034556",
   "scarlattan-theatre": "872606826657624116",
@@ -41697,6 +41697,72 @@
    "reply_to": null,
    "reply_excerpt": "",
    "url": "https://discord.com/channels/872599744793419776/874108288957034556/1587079861711933461"
+  },
+  {
+   "id": "1587116722954178631",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-12-28T14:35:13.955000+00:00",
+   "edited": null,
+   "content": "Abysal is very much a not am",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1587116722954178631"
+  },
+  {
+   "id": "1587120994605342740",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-12-28T14:52:12.396000+00:00",
+   "edited": null,
+   "content": "if you wait about 3 minutes for my eoy post...",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1587120994605342740"
+  },
+  {
+   "id": "1587121476241326233",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-12-28T14:54:07.227000+00:00",
+   "edited": null,
+   "content": "I actually love hand-writing things but there's so little cause for it anymore",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1587121476241326233"
+  },
+  {
+   "id": "1587122318629540000",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-12-28T14:57:28.068000+00:00",
+   "edited": null,
+   "content": "I did find one of the hand-written maps I had when I was building the tree",
+   "attachments": [
+    {
+     "url": "https://cdn.discordapp.com/attachments/874108288957034556/1587122318310776983/tier3branches.png?ex=6b33ca57&is=6b3278d7&hm=291e9c59021e17214a9a575ac320920739e988fcee5ff9e2ac87b43e4716f152&",
+     "name": "tier3branches.png",
+     "ct": "image/png"
+    }
+   ],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1587122318629540000"
   }
  ]
 }
