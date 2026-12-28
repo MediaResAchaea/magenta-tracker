@@ -17,10 +17,10 @@
   }
  ],
  "guild": "872599744793419776",
- "generated_at": "2026-12-28T18:02:03.917959+00:00",
+ "generated_at": "2026-12-28T19:02:13.362424+00:00",
  "refresh_hours": 6,
- "since_id": "1587161593790070937",
- "count": 2838,
+ "since_id": "1587171755942871124",
+ "count": 2839,
  "channels": {
   "north-of-new-thera": "874108288957034556",
   "scarlattan-theatre": "872606826657624116",
@@ -43041,6 +43041,21 @@
    "reply_to": null,
    "reply_excerpt": "",
    "url": "https://discord.com/channels/872599744793419776/874108288957034556/1587161593790070937"
+  },
+  {
+   "id": "1587171755942871124",
+   "author_id": "1233523505006383184",
+   "author": "Edra",
+   "channel_id": "872602471690797076",
+   "channel": "matsuhama-arena",
+   "ts": "2026-12-28T18:13:54.842000+00:00",
+   "edited": null,
+   "content": "shield actually scales better than diamondskin iirc, but Magi gets stoneskin too. Shield also give magic resist which magi skins don't",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/872602471690797076/1587171755942871124"
   }
  ]
 }
