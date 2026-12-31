@@ -17,10 +17,10 @@
   }
  ],
  "guild": "872599744793419776",
- "generated_at": "2026-12-31T12:00:11.012722+00:00",
+ "generated_at": "2026-12-31T13:00:08.658161+00:00",
  "refresh_hours": 6,
- "since_id": "1587999783866605800",
- "count": 2861,
+ "since_id": "1588174568517013539",
+ "count": 2863,
  "channels": {
   "north-of-new-thera": "874108288957034556",
   "scarlattan-theatre": "872606826657624116",
@@ -43398,6 +43398,36 @@
    "reply_to": null,
    "reply_excerpt": "",
    "url": "https://discord.com/channels/872599744793419776/1518055855730327692/1587999783866605800"
+  },
+  {
+   "id": "1588174122599579741",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-12-31T12:36:57.676000+00:00",
+   "edited": null,
+   "content": "<:ictihmm:1372974273412599929>",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1588174122599579741"
+  },
+  {
+   "id": "1588174568517013539",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2026-12-31T12:38:43.991000+00:00",
+   "edited": null,
+   "content": "Is Fih Tih's brother",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1588174568517013539"
   }
  ]
 }
