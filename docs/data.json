@@ -17,10 +17,10 @@
   }
  ],
  "guild": "872599744793419776",
- "generated_at": "2027-01-01T21:00:08.033642+00:00",
+ "generated_at": "2027-01-01T22:00:06.716777+00:00",
  "refresh_hours": 6,
- "since_id": "1588494531664412704",
- "count": 2879,
+ "since_id": "1588672887458496724",
+ "count": 2880,
  "channels": {
   "north-of-new-thera": "874108288957034556",
   "scarlattan-theatre": "872606826657624116",
@@ -43680,6 +43680,21 @@
    "reply_to": null,
    "reply_excerpt": "",
    "url": "https://discord.com/channels/872599744793419776/874108288957034556/1588494531664412704"
+  },
+  {
+   "id": "1588672887458496724",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "1340099617722994729",
+   "channel": "feedback / QoL suggestions",
+   "ts": "2027-01-01T21:38:52.485000+00:00",
+   "edited": null,
+   "content": "Definitely no to putting order membership on honours. Too abusable by omission to start witch-hunts if someone doesn't have it enabled or can't and refuses when demanded etc. Sorry!",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/1340099617722994729/1588672887458496724"
   }
  ]
 }
