@@ -17,10 +17,10 @@
   }
  ],
  "guild": "872599744793419776",
- "generated_at": "2027-01-01T09:00:07.967069+00:00",
+ "generated_at": "2027-01-01T10:00:05.350832+00:00",
  "refresh_hours": 6,
- "since_id": "1588439768801349723",
- "count": 2878,
+ "since_id": "1588494531664412704",
+ "count": 2879,
  "channels": {
   "north-of-new-thera": "874108288957034556",
   "scarlattan-theatre": "872606826657624116",
@@ -43665,6 +43665,21 @@
    "reply_to": null,
    "reply_excerpt": "",
    "url": "https://discord.com/channels/872599744793419776/874108288957034556/1588439768801349723"
+  },
+  {
+   "id": "1588494531664412704",
+   "author_id": "196754806868541440",
+   "author": "Ictinus",
+   "channel_id": "874108288957034556",
+   "channel": "north-of-new-thera",
+   "ts": "2027-01-01T09:50:09.150000+00:00",
+   "edited": null,
+   "content": "It snowed overnight... <@236895201367425026>",
+   "attachments": [],
+   "embeds": [],
+   "reply_to": null,
+   "reply_excerpt": "",
+   "url": "https://discord.com/channels/872599744793419776/874108288957034556/1588494531664412704"
   }
  ]
 }
